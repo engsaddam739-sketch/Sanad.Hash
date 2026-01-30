@@ -1,0 +1,203 @@
+{% extends "base.html" %}
+
+{% block title %}الرئيسية{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold mb-4">مستشارك السيبراني المتكامل</h1>
+        <p class="lead mb-5">منصة ذكية لحمايتك من التهديدات الرقمية، فحص الروابط، وتعليمك كيفية التصدي للهجمات، كل ذلك
+            في مكان واحد.</p>
+        <a href="#tools" class="btn btn-light btn-lg px-5 mx-2 rounded-pill fw-bold">ابدأ الفحص الآن</a>
+        <a href="#academy" class="btn btn-outline-light btn-lg px-5 mx-2 rounded-pill">تعلم الحماية</a>
+    </div>
+</section>
+
+<!-- Features / Tools Section -->
+<section id="tools" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold text-primary">الأدوات الأمنية</h2>
+        <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-4">
+            <!-- URL Scanner -->
+            <div class="col">
+                <div class="card feature-card h-100 p-3">
+                    <div class="card-body text-center">
+                        <div class="display-4 text-warning mb-3">🔍</div>
+                        <h3 class="card-title h4">فحص الروابط</h3>
+                        <p class="card-text text-muted">تأكد من سلامة الروابط باستخدام الذكاء الاصطناعي.</p>
+                        <hr>
+                        <div class="input-group mb-3">
+                            <input type="text" id="urlInput" class="form-control" placeholder="الرابط...">
+                            <button class="btn btn-warning" onclick="scanUrl()">فحص</button>
+                        </div>
+                        <div id="urlResult" class="d-none alert mt-2 x-small"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Media Detector -->
+            <div class="col">
+                <div class="card feature-card h-100 p-3 bg-light border-primary border-bottom border-4">
+                    <div class="card-body text-center">
+                        <div class="display-4 text-primary mb-3">🖼️</div>
+                        <h3 class="card-title h4">كاشف الوسائط</h3>
+                        <p class="card-text text-muted">هل الصورة/الفيديو حقيقي أم صنع بالذكاء الاصطناعي؟</p>
+                        <hr>
+                        <div class="mb-3">
+                            <input type="file" id="mediaInput" class="form-control form-control-sm"
+                                accept="image/*,video/*">
+                            <button class="btn btn-primary btn-sm w-100 mt-2" onclick="detectAiMedia()">تحليل
+                                الوسائط</button>
+                        </div>
+                        <div id="mediaResult" class="d-none alert mt-2 x-small"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Password Analyzer -->
+            <div class="col">
+                <div class="card feature-card h-100 p-3">
+                    <div class="card-body text-center">
+                        <div class="display-4 text-success mb-3">🔐</div>
+                        <h3 class="card-title h4">قوة المرور</h3>
+                        <p class="card-text text-muted">اختبر قوة كلمة المرور والوقت اللازم لكسرها.</p>
+                        <hr>
+                        <div class="input-group mb-3">
+                            <input type="password" id="passwordInput" class="form-control" placeholder="...">
+                            <button class="btn btn-success" onclick="analyzePassword()">تحليل</button>
+                        </div>
+                        <div id="passwordResult" class="d-none alert mt-2 x-small"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Breach Checker -->
+            <div class="col">
+                <div class="card feature-card h-100 p-3">
+                    <div class="card-body text-center">
+                        <div class="display-4 text-danger mb-3">📧</div>
+                        <h3 class="card-title h4">كاشف التسريبات</h3>
+                        <p class="card-text text-muted">تحقق من تسريب بريدك في الاختراقات العالمية.</p>
+                        <hr>
+                        <div class="input-group mb-3">
+                            <input type="email" id="emailInput" class="form-control" placeholder="بريدك...">
+                            <button class="btn btn-danger" onclick="checkBreach()">تحقق</button>
+                        </div>
+                        <div id="breachResult" class="d-none alert mt-2 x-small"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Cyber Command Center: Strategic Threat Map of Iraq -->
+<section id="command-center" class="cyber-command-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <div class="iraq-map-container mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h2 class="h4 mb-0"><i class="bi bi-radar me-2"></i> خريطة التهديدات السيبرانية - جمهورية العراق
+                        </h2>
+                        <span class="badge bg-success"><span class="status-glow"></span> LIVE FEED - SECURE</span>
+                    </div>
+                    <!-- Stylized Simplified SVG Map of Iraq (Visual Representation) -->
+                    <div class="text-center p-4">
+                        <svg viewBox="0 0 400 450" class="map-svg" style="max-height: 400px;">
+                            <!-- Generic Iraq Shape for Visualization -->
+                            <path class="province"
+                                d="M150,50 L250,50 L320,150 L350,300 L250,400 L100,400 L50,250 L80,100 Z" />
+                            <circle cx="200" cy="230" r="10" fill="#f59e0b">
+                                <animate attributeName="r" values="5;15;5" dur="2s" repeatCount="indefinite" />
+                            </circle>
+                            <circle cx="280" cy="180" r="8" fill="#ef4444" opacity="0.6"></circle>
+                            <circle cx="150" cy="320" r="12" fill="#3b82f6" opacity="0.4"></circle>
+                            <!-- Labels for major regions -->
+                            <text x="180" y="250" fill="white" font-size="10" font-weight="bold">بغداد</text>
+                            <text x="260" y="200" fill="white" font-size="8">ديالى</text>
+                            <text x="240" y="380" fill="white" font-size="8">البصرة</text>
+                            <text x="120" y="80" fill="white" font-size="8">الموصل</text>
+                        </svg>
+                    </div>
+                    <div class="mt-3 p-3 bg-dark rounded text-end x-small">
+                        <p class="mb-0 text-info">البينات أعلاه تمثل كثافة البلاغات الوطنية الموثقة بنظام
+                            <b>Blockchain</b> التابع لمنصة سند.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="ps-lg-4">
+                    <h2 class="display-5 fw-bold mb-4 text-white">السيادة الرقمية</h2>
+                    <p class="lead text-secondary mb-5">نحن لا نقوم بحفظ البيانات فحسب، بل نحميها ببروتوكولات دفاعية غير
+                        قابلة للنقض.</p>
+
+                    <div class="command-stat-card mb-3">
+                        <h5 class="text-primary fw-bold"><i class="bi bi-shield-lock-fill me-2"></i> سلاسل الثقة
+                            (Blockchain)</h5>
+                        <p class="small text-secondary">كل بلاغ يتم ربطه بالتقرير السابق، مما يمنع التلاعب بالسجلات
+                            التاريخية نهائياً.</p>
+                    </div>
+
+                    <div class="command-stat-card mb-3" style="border-left-color: #10b981;">
+                        <h5 class="text-success fw-bold"><i class="bi bi-patch-check-fill me-2"></i> التوقيع السيادي RSA
+                        </h5>
+                        <p class="small text-secondary">التقارير المرفقة تحمل البصمة الرقمية الخاصة بسيرفراتنا المعتمدة.
+                        </p>
+                    </div>
+
+                    <div class="command-stat-card mb-4" style="border-left-color: #f59e0b;">
+                        <h5 class="text-warning fw-bold"><i class="bi bi-eye-slash-fill me-2"></i> نظام الخصوصية المطلق
+                        </h5>
+                        <p class="small text-secondary">تقنية Masking تضمن عدم ظهور بيانات الضحية عشوائياً عند فحص الـ
+                            QR.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Reporting Section -->
+<section id="report" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold text-dark">الإبلاغ عن جريمة إلكترونية</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-lg">
+                    <div class="card-body p-5">
+                        <p class="text-muted text-center mb-4">بياناتك مشفرة بالكامل ولا يتم مشاركتها إلا مع الجهات
+                            الأمنية المختصة.</p>
+                        <form onsubmit="submitReport(event)">
+                            <div class="mb-3">
+                                <label class="form-label">نوع الجريمة</label>
+                                <select class="form-select" id="crimeType">
+                                    <option>ابتزاز إلكتروني</option>
+                                    <option>انتحال شخصية</option>
+                                    <option>احتيال مالي</option>
+                                    <option>أخرى</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">وصف المشكلة</label>
+                                <textarea class="form-control" id="crimeDesc" rows="4"
+                                    placeholder="اشرح ما حدث بالتفصيل لتفعيل الذكاء الاصطناعي..." required></textarea>
+                                <div id="aiSuggestion" class="form-text text-primary mt-1"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">رفع الأدلة (صور/محادثات)</label>
+                                <input type="file" class="form-control" id="evidenceFile">
+                                <div class="form-text">سيتم استخدام تقنية Hashing لضمان عدم التلاعب بالملف.</div>
+                            </div>
+                            <button type="submit" class="btn btn-dark w-100 btn-lg rounded-pill">إرسال البلاغ وتشفير
+                                البيانات</button>
+                        </form>
+                        <div id="reportResult" class="d-none alert alert-success mt-3 text-center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

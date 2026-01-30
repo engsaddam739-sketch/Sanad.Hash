@@ -1,0 +1,107 @@
+:root {
+    --primary-color: #1e3a8a;
+    --secondary-color: #3b82f6;
+    --accent-color: #f59e0b;
+}
+
+body {
+    font-family: 'Inter', 'Noto Sans Arabic', sans-serif;
+    color: #1f2937;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 100px 0;
+}
+
+.feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+    border: none !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.x-small {
+    font-size: 0.75rem;
+}
+
+/* Forensic & Cyber Command UI */
+.forensic-card {
+    background: #ffffff;
+    border: 1px solid #1e3c72;
+}
+
+.forensic-header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.cyber-command-section {
+    background: #0b1121;
+    color: #e2e8f0;
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.iraq-map-container {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    padding: 30px;
+    box-shadow: 0 0 30px rgba(37, 99, 235, 0.2);
+}
+
+.map-svg {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0 0 10px rgba(59, 130, 246, 0.5));
+}
+
+.province {
+    fill: #1e293b;
+    stroke: #3b82f6;
+    stroke-width: 0.5;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.province:hover {
+    fill: #2563eb;
+    stroke: #60a5fa;
+    stroke-width: 1;
+}
+
+.status-glow {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    background: #10b981;
+    box-shadow: 0 0 10px #10b981;
+    margin-right: 8px;
+}
+
+.command-stat-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 15px;
+    border-left: 3px solid #3b82f6;
+}

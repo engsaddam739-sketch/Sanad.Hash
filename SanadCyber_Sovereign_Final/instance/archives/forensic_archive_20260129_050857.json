@@ -1,0 +1,52 @@
+[
+    {
+        "id": "786e9378f46d",
+        "timestamp": "2026-01-28T15:02:20.085684",
+        "type": "ابتزاز إلكتروني",
+        "details": "تعرضت لعملية ابتزاز إلكتروني من قبل شخص مجهول يدعي امتلاكه لبيانات حساسة تخصني. بدأ التهديد عبر تطبيق [اسم التطبيق]، وقد أرفقت لقطات شاشة (Screenshots) توضح لغة التهديد، الحساب المستخدم، والمطالب المالية المطلوبة. أرجو اتخاذ الإجراءات القانونية اللازمة وحمايتي.\"",
+        "evidence_hashes": [
+            "d99a4d198037f25806bb4612d7dba6a402b61147c6349054d77e67276c3ae0ad"
+        ],
+        "evidence_path": "C:\\Users\\Eng Saddam Sami\\.gemini\\antigravity\\scratch\\sanad-cyber\\instance\\archives\\786e9378f46d_1.jpg"
+    },
+    {
+        "id": "0f0c86159e1a",
+        "timestamp": "2026-01-28T15:09:23.873134",
+        "type": "ابتزاز إلكتروني",
+        "details": "تعرضت لعملية ابتزاز إلكتروني من قبل شخص مجهول يدعي امتلاكه لبيانات حساسة تخصني. بدأ التهديد عبر تطبيق [اسم التطبيق]، وقد أرفقت لقطات شاشة (Screenshots) توضح لغة التهديد، الحساب المستخدم، والمطالب المالية المطلوبة. أرجو اتخاذ الإجراءات القانونية اللازمة وحمايتي.\"",
+        "evidence_hashes": [
+            "d99a4d198037f25806bb4612d7dba6a402b61147c6349054d77e67276c3ae0ad"
+        ],
+        "evidence_path": "C:\\Users\\Eng Saddam Sami\\.gemini\\antigravity\\scratch\\sanad-cyber\\instance\\archives\\0f0c86159e1a_1.jpg"
+    },
+    {
+        "id": "486d24031dce",
+        "timestamp": "2026-01-28T15:15:35.985497",
+        "type": "ابتزاز إلكتروني",
+        "details": "تعرضت لعملية ابتزاز إلكتروني من قبل شخص مجهول يدعي امتلاكه لبيانات حساسة تخصني. بدأ التهديد عبر تطبيق [اسم التطبيق]، وقد أرفقت لقطات شاشة (Screenshots) توضح لغة التهديد، الحساب المستخدم، والمطالب المالية المطلوبة. أرجو اتخاذ الإجراءات القانونية اللازمة وحمايتي.",
+        "evidence_hashes": [
+            "d99a4d198037f25806bb4612d7dba6a402b61147c6349054d77e67276c3ae0ad"
+        ],
+        "evidence_path": "C:\\Users\\Eng Saddam Sami\\.gemini\\antigravity\\scratch\\sanad-cyber\\instance\\archives\\486d24031dce_1.jpg"
+    },
+    {
+        "id": "3902d6fee1a3",
+        "timestamp": "2026-01-28T21:53:21.113081",
+        "type": "ابتزاز إلكتروني",
+        "details": "تعرضت لعملية ابتزاز إلكتروني من قبل شخص مجهول يدعي امتلاكه لبيانات حساسة تخصني. بدأ التهديد عبر تطبيق [اسم التطبيق]، وقد أرفقت لقطات شاشة (Screenshots) توضح لغة التهديد، الحساب المستخدم، والمطالب المالية المطلوبة. أرجو اتخاذ الإجراءات القانونية اللازمة وحمايتي.\"",
+        "evidence_hashes": [
+            "d99a4d198037f25806bb4612d7dba6a402b61147c6349054d77e67276c3ae0ad"
+        ],
+        "evidence_path": "C:\\Users\\Eng Saddam Sami\\.gemini\\antigravity\\scratch\\sanad-cyber\\instance\\archives\\3902d6fee1a3_1.jpg"
+    },
+    {
+        "id": "TEST_IMG",
+        "timestamp": "2026-01-28T22:06:31.341271",
+        "type": "تجربة تقنية",
+        "details": "[TAMP_DATA_ERROR_OR_INVALID_KEY]",
+        "evidence_hashes": [
+            "35a9003afcead2535e48b743d97ee97e18bd0838b7b7e0b7cede68f872c66939"
+        ],
+        "evidence_path": "C:\\Users\\Eng Saddam Sami\\.gemini\\antigravity\\scratch\\sanad-cyber\\instance\\archives\\test_evidence.txt"
+    }
+]
